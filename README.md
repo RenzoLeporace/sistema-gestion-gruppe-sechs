@@ -4,6 +4,10 @@
 
 Aplicación de escritorio en C# y Windows Forms para gestionar las operaciones de una empresa de seguridad. Centraliza clientes, contratos, servicios, personal, vehículos y facturación en una misma interfaz.
 
+## Autoría y uso de IA
+
+El código de la versión universitaria original fue escrito a mano. En una etapa posterior utilicé IA como apoyo para transformar esa entrega académica y adaptarla a convenciones y prácticas habituales de desarrollo profesional. La versión original no fue generada por IA.
+
 ## Funcionalidades
 
 - Registrar clientes y gestionar contratos y servicios.
